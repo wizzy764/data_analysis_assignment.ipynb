@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+mysqlclient; platform_system == "Linux" or platform_system == "Darwin"
+pymysql; platform_system == "Windows"
+python-dotenv
